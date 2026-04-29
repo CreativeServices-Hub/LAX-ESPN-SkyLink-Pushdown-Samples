@@ -2,10 +2,7 @@
 
 var p; // shortcut to reference prototypes
 var lib={};var ss={};var img={};
-lib.ssMetadata = [
-		{name:"300x250_atlas_P_1", frames: [[0,337,2994,83],[2996,0,99,792],[1225,288,663,43],[0,0,1223,335],[1225,0,410,274],[1637,0,332,286]]},
-		{name:"300x250_atlas_NP_1", frames: [[0,0,845,276]]}
-];
+lib.ssMetadata = [];
 
 
 (lib.AnMovieClip = function(){
@@ -28,53 +25,81 @@ lib.ssMetadata = [
 
 
 
-(lib._1280x418DD = function() {
-	this.initialize(ss["300x250_atlas_NP_1"]);
-	this.gotoAndStop(0);
-}).prototype = p = new cjs.Sprite();
+(lib.LAXSkyLink_0000s_0000_Usethislogo = function() {
+	this.initialize(img.LAXSkyLink_0000s_0000_Usethislogo);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
 
 
-
-(lib.Bitmap14 = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
-	this.gotoAndStop(0);
-}).prototype = p = new cjs.Sprite();
-
+(lib.LAXSkyLink_0000s_0000s_0000_Learnmore = function() {
+	this.initialize(img.LAXSkyLink_0000s_0000s_0000_Learnmore);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
 
 
-(lib.Bitmap2 = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
-	this.gotoAndStop(1);
-}).prototype = p = new cjs.Sprite();
+(lib.LAXSkyLink_0000s_0000s_0001_Rectangle2 = function() {
+	this.initialize(img.LAXSkyLink_0000s_0000s_0001_Rectangle2);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
 
 
-
-(lib.Bitmap3 = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
-	this.gotoAndStop(2);
-}).prototype = p = new cjs.Sprite();
-
+(lib.LAXSkyLink_0000s_0001_Rectangle1copy2 = function() {
+	this.initialize(img.LAXSkyLink_0000s_0001_Rectangle1copy2);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
 
 
-(lib.Bitmap4 = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
-	this.gotoAndStop(3);
-}).prototype = p = new cjs.Sprite();
+(lib.LAXSkyLink_0000s_0002_Soonthisfreeservicewillconnectyoudirectlytoyourterm = function() {
+	this.initialize(img.LAXSkyLink_0000s_0002_Soonthisfreeservicewillconnectyoudirectlytoyourterm);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
 
 
-
-(lib.box = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
-	this.gotoAndStop(4);
-}).prototype = p = new cjs.Sprite();
-
+(lib.LAXSkyLink_0000s_0004_LAXSkyLink_ = function() {
+	this.initialize(img.LAXSkyLink_0000s_0004_LAXSkyLink_);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
 
 
-(lib.lid = function() {
-	this.initialize(ss["300x250_atlas_P_1"]);
-	this.gotoAndStop(5);
-}).prototype = p = new cjs.Sprite();
+(lib.LAXSkyLink_0000s_0005_Intestingnowtohelpyouskipthetrafficlater = function() {
+	this.initialize(img.LAXSkyLink_0000s_0005_Intestingnowtohelpyouskipthetrafficlater);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
 
+
+(lib.squareimage1 = function() {
+	this.initialize(img.squareimage1);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
+
+
+(lib.squareimage2 = function() {
+	this.initialize(img.squareimage2);
+}).prototype = p = new cjs.Bitmap();
+p.nominalBounds = new cjs.Rectangle(0,0,600,500);
+
+
+(lib.Symbol7 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.LAXSkyLink_0000s_0004_LAXSkyLink_();
+	this.instance.setTransform(0,0,0.5,0.5);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
 
 
 (lib.Symbol6 = function(mode,startPosition,loop,reversed) {
@@ -88,16 +113,16 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_11
-	this.instance = new lib.lid();
-	this.instance.setTransform(-977.8,584.95,2.6408,2.6408,-14.9988);
+	// Layer_1
+	this.instance = new lib.LAXSkyLink_0000s_0005_Intestingnowtohelpyouskipthetrafficlater();
+	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-977.8,358.1,1042.3,956.4);
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
 
 
 (lib.Symbol5 = function(mode,startPosition,loop,reversed) {
@@ -111,16 +136,65 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_9
-	this.instance = new lib.box();
-	this.instance.setTransform(-913,46,2.5731,2.5732);
+	// Layer_1
+	this.instance = new lib.LAXSkyLink_0000s_0000_Usethislogo();
+	this.instance.setTransform(0,0,0.5,0.5);
 
 	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-913,46,1055,705.1);
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
+
+
+(lib.Symbol4 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.LAXSkyLink_0000s_0000s_0000_Learnmore();
+	this.instance.setTransform(0,0,0.5,0.5);
+
+	this.instance_1 = new lib.LAXSkyLink_0000s_0000s_0001_Rectangle2();
+	this.instance_1.setTransform(0,0,0.5,0.5);
+
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
+
+
+(lib.Symbol3 = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.instance = new lib.LAXSkyLink_0000s_0002_Soonthisfreeservicewillconnectyoudirectlytoyourterm();
+	this.instance.setTransform(0,0,0.5,0.5);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = p = new cjs.MovieClip();
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
 
 
 (lib.Symbol2 = function(mode,startPosition,loop,reversed) {
@@ -134,19 +208,16 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Layer_3
-	this.instance = new lib.Bitmap14();
-	this.instance.setTransform(-283,-85,0.3799,0.3799);
+	// Layer_1
+	this.instance = new lib.squareimage1();
+	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.Bitmap4();
-	this.instance_1.setTransform(-409,-123,1.0437,0.3156);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-409,-123,1276.4,105.8);
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
 
 
 (lib.Symbol1 = function(mode,startPosition,loop,reversed) {
@@ -161,21 +232,15 @@ if (reversed == null) { reversed = false; }
 	cjs.MovieClip.apply(this,[props]);
 
 	// Layer_1
-	this.instance = new lib.Bitmap3();
-	this.instance.setTransform(-372,739,1.1528,1.1535);
+	this.instance = new lib.squareimage2();
+	this.instance.setTransform(0,0,0.5,0.5);
 
-	this.instance_1 = new lib.Bitmap2();
-	this.instance_1.setTransform(-680,-190,1,1.2745);
-
-	this.instance_2 = new lib._1280x418DD();
-	this.instance_2.setTransform(-1561,-184,3.7883,3.7884);
-
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.instance_2},{t:this.instance_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new cjs.MovieClip();
-p.nominalBounds = new cjs.Rectangle(-1561,-190,3201.1,1051.6);
+p.nominalBounds = new cjs.Rectangle(0,0,300,250);
 
 
 // stage content:
@@ -190,47 +255,128 @@ if (reversed == null) { reversed = false; }
 	props.reversed = reversed;
 	cjs.MovieClip.apply(this,[props]);
 
-	// Symbol_6
-	this.instance = new lib.Symbol6("synched",0);
-	this.instance.setTransform(154.65,353.15,0.25,0.25,14.9974,0,0,-437.5,843.7);
-	this.instance._off = true;
+	// Layer_8
+	this.instance = new lib.Symbol7("synched",0);
+	this.instance.setTransform(640,223,1,1,0,0,0,640,209);
+	this.instance.alpha = 0;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance).wait(30).to({_off:false},0).wait(1).to({regX:-456.6,regY:836.3,rotation:14.9976,x:150.55,y:328.65},0).wait(1).to({rotation:14.9977,x:150.6,y:308.35},0).wait(1).to({rotation:14.9979,x:150.7,y:289.15},0).wait(1).to({rotation:14.998,x:150.75,y:271.05},0).wait(1).to({rotation:14.9981,x:150.8,y:254},0).wait(1).to({rotation:14.9982,x:150.85,y:238.15},0).wait(1).to({rotation:14.9983,x:150.9,y:223.35},0).wait(1).to({rotation:14.9984,x:150.95,y:209.6},0).wait(1).to({rotation:14.9985,x:151,y:197},0).wait(1).to({rotation:14.9986,x:151.05,y:185.45},0).wait(1).to({rotation:14.9987,x:151.1,y:175.05},0).wait(1).to({x:151.15,y:165.75},0).wait(1).to({rotation:14.9988,y:157.5},0).wait(1).to({rotation:14.9989,x:151.2,y:150.4},0).wait(1).to({y:144.35},0).wait(1).to({y:139.4},0).wait(1).to({rotation:14.999,x:151.25,y:135.55},0).wait(1).to({y:132.8},0).wait(1).to({y:131.15},0).wait(1).to({regX:-437.7,regY:843.5,x:155.4,y:133.65},0).wait(11).to({startPosition:0},0).to({regX:-437.8,regY:843.2,rotation:23.96,x:474.8,y:118.5},13,cjs.Ease.backIn).wait(166));
+	this.timeline.addTween(cjs.Tween.get(this.instance).to({y:209,alpha:1},15,cjs.Ease.cubicOut).wait(72).to({startPosition:0},0).to({y:183,alpha:0},9,cjs.Ease.cubicIn).wait(144));
 
-	// Symbol_5
-	this.instance_1 = new lib.Symbol5("synched",0);
-	this.instance_1.setTransform(157.5,126.35,0.2442,0.2442,0,0,0,-337.2,366.9);
+	// Layer_7
+	this.instance_1 = new lib.Symbol6("synched",0);
+	this.instance_1.setTransform(640,229,1,1,0,0,0,640,209);
+	this.instance_1.alpha = 0;
 	this.instance_1._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(61).to({_off:false},0).to({regX:-337.4,regY:367.4,scaleX:0.2542,scaleY:0.2543,x:161.6,y:124.5},13,cjs.Ease.get(1)).wait(166));
+	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(4).to({_off:false},0).to({y:209,alpha:1},15,cjs.Ease.cubicOut).wait(70).to({startPosition:0},0).to({y:183,alpha:0},9,cjs.Ease.cubicIn).wait(142));
 
-	// Symbol_2
-	this.instance_2 = new lib.Symbol2("synched",0);
-	this.instance_2.setTransform(-233.2,35.4,0.25,0.25);
+	// Layer_6
+	this.instance_2 = new lib.Symbol5("synched",0);
+	this.instance_2.setTransform(646,241,1,1,0,0,0,640,209);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_2).to({x:80},24,cjs.Ease.circOut).wait(216));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(121).to({startPosition:0},0).to({x:640,y:209},15,cjs.Ease.cubicInOut).wait(104));
 
-	// Symbol_1
-	this.instance_3 = new lib.Symbol1("synched",0);
-	this.instance_3.setTransform(150,45,0.25,0.25);
+	// Layer_5
+	this.instance_3 = new lib.Symbol4("synched",0);
+	this.instance_3.setTransform(325.95,111.45,0.1116,0.1116,0,0,0,1102,272.9);
+	this.instance_3._off = true;
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(240));
+	this.timeline.addTween(cjs.Tween.get(this.instance_3).wait(129).to({_off:false},0).to({regX:1102.1,regY:273,scaleX:1,scaleY:1,x:1102.1,y:273},17,cjs.Ease.backOut).wait(94));
+
+	// Layer_4
+	this.instance_4 = new lib.Symbol3("synched",0);
+	this.instance_4.setTransform(732.05,209,1,1,0,0,0,640,209);
+	this.instance_4.alpha = 0;
+	this.instance_4._off = true;
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_4).wait(98).to({_off:false},0).to({x:640,alpha:1},14,cjs.Ease.cubicOut).wait(128));
+
+	// Layer_3
+	this.instance_5 = new lib.LAXSkyLink_0000s_0001_Rectangle1copy2();
+	this.instance_5.setTransform(0,0,0.5,0.5);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_5).wait(240));
+
+	// Layer_9 (mask)
+	var mask = new cjs.Shape();
+	mask._off = true;
+	var mask_graphics_89 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_90 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_91 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_92 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_93 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_94 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_95 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_96 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_97 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_98 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_99 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_100 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_101 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_102 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_103 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_104 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_105 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_106 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_107 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_108 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_109 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_110 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_111 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_112 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_113 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_114 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_115 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_116 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_117 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_118 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_119 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_120 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+	var mask_graphics_121 = new cjs.Graphics().p("EjDZgPOMEc5ifJMBp6C9mMkc5CfJg");
+
+	this.timeline.addTween(cjs.Tween.get(mask).to({graphics:null,x:0,y:0}).wait(89).to({graphics:mask_graphics_89,x:1268.0069,y:-194.2277}).wait(1).to({graphics:mask_graphics_90,x:1244.2311,y:-182.4034}).wait(1).to({graphics:mask_graphics_91,x:1221.9408,y:-171.3177}).wait(1).to({graphics:mask_graphics_92,x:1201.0882,y:-160.9474}).wait(1).to({graphics:mask_graphics_93,x:1181.6253,y:-151.2679}).wait(1).to({graphics:mask_graphics_94,x:1163.5038,y:-142.2558}).wait(1).to({graphics:mask_graphics_95,x:1146.6766,y:-133.8871}).wait(1).to({graphics:mask_graphics_96,x:1131.0948,y:-126.1382}).wait(1).to({graphics:mask_graphics_97,x:1116.712,y:-118.9845}).wait(1).to({graphics:mask_graphics_98,x:1103.4779,y:-112.4033}).wait(1).to({graphics:mask_graphics_99,x:1091.3463,y:-106.3701}).wait(1).to({graphics:mask_graphics_100,x:1080.2691,y:-100.8612}).wait(1).to({graphics:mask_graphics_101,x:1070.1981,y:-95.8527}).wait(1).to({graphics:mask_graphics_102,x:1061.0856,y:-91.3207}).wait(1).to({graphics:mask_graphics_103,x:1052.8839,y:-87.2415}).wait(1).to({graphics:mask_graphics_104,x:1045.5445,y:-83.5916}).wait(1).to({graphics:mask_graphics_105,x:1039.0194,y:-80.3466}).wait(1).to({graphics:mask_graphics_106,x:1033.2613,y:-77.4828}).wait(1).to({graphics:mask_graphics_107,x:1028.2217,y:-74.9763}).wait(1).to({graphics:mask_graphics_108,x:1023.8536,y:-72.8037}).wait(1).to({graphics:mask_graphics_109,x:1020.1072,y:-70.9412}).wait(1).to({graphics:mask_graphics_110,x:1016.9371,y:-69.3643}).wait(1).to({graphics:mask_graphics_111,x:1014.2938,y:-68.0494}).wait(1).to({graphics:mask_graphics_112,x:1012.1292,y:-66.9731}).wait(1).to({graphics:mask_graphics_113,x:1010.3958,y:-66.1113}).wait(1).to({graphics:mask_graphics_114,x:1009.0462,y:-65.4399}).wait(1).to({graphics:mask_graphics_115,x:1008.032,y:-64.9359}).wait(1).to({graphics:mask_graphics_116,x:1007.3052,y:-64.5741}).wait(1).to({graphics:mask_graphics_117,x:1006.8184,y:-64.332}).wait(1).to({graphics:mask_graphics_118,x:1006.5223,y:-64.1849}).wait(1).to({graphics:mask_graphics_119,x:1006.371,y:-64.1097}).wait(1).to({graphics:mask_graphics_120,x:1006.3152,y:-64.0818}).wait(1).to({graphics:mask_graphics_121,x:1006.3067,y:-64.0778}).wait(119));
+
+	// Layer_2
+	this.instance_6 = new lib.Symbol1("synched",0);
+	this.instance_6.setTransform(640,209,1,1,0,0,0,640,209);
+	this.instance_6._off = true;
+
+	var maskedShapeInstanceList = [this.instance_6];
+
+	for(var shapedInstanceItr = 0; shapedInstanceItr < maskedShapeInstanceList.length; shapedInstanceItr++) {
+		maskedShapeInstanceList[shapedInstanceItr].mask = mask;
+	}
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_6).wait(89).to({_off:false},0).wait(151));
+
+	// Layer_1
+	this.instance_7 = new lib.Symbol2("synched",0);
+	this.instance_7.setTransform(640,209,1,1,0,0,0,640,209);
+
+	this.timeline.addTween(cjs.Tween.get(this.instance_7).wait(240));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(-185.4,122.5,779.6,322);
+p.nominalBounds = new cjs.Rectangle(130,99,262.1,183);
 // library properties:
 lib.properties = {
-	id: '12F0CBE7016F4FBAA1D11564ED923E04',
+	id: '6EFA174C690A4AF88678C6F68BBD8B97',
 	width: 300,
 	height: 250,
 	fps: 30,
 	color: "#FFFFFF",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/300x250_atlas_P_1.png", id:"300x250_atlas_P_1"},
-		{src:"images/300x250_atlas_NP_1.jpg", id:"300x250_atlas_NP_1"}
+		{src:"images/LAXSkyLink_0000s_0000_Usethislogo.png", id:"LAXSkyLink_0000s_0000_Usethislogo"},
+		{src:"images/LAXSkyLink_0000s_0000s_0000_Learnmore.png", id:"LAXSkyLink_0000s_0000s_0000_Learnmore"},
+		{src:"images/LAXSkyLink_0000s_0000s_0001_Rectangle2.png", id:"LAXSkyLink_0000s_0000s_0001_Rectangle2"},
+		{src:"images/LAXSkyLink_0000s_0001_Rectangle1copy2.png", id:"LAXSkyLink_0000s_0001_Rectangle1copy2"},
+		{src:"images/LAXSkyLink_0000s_0002_Soonthisfreeservicewillconnectyoudirectlytoyourterm.png", id:"LAXSkyLink_0000s_0002_Soonthisfreeservicewillconnectyoudirectlytoyourterm"},
+		{src:"images/LAXSkyLink_0000s_0004_LAXSkyLink_.png", id:"LAXSkyLink_0000s_0004_LAXSkyLink_"},
+		{src:"images/LAXSkyLink_0000s_0005_Intestingnowtohelpyouskipthetrafficlater.png", id:"LAXSkyLink_0000s_0005_Intestingnowtohelpyouskipthetrafficlater"},
+		{src:"images/squareimage1.jpg", id:"squareimage1"},
+		{src:"images/squareimage2.jpg", id:"squareimage2"}
 	],
 	preloads: []
 };
@@ -268,7 +414,7 @@ an.bootstrapCallback=function(fnCallback) {
 };
 
 an.compositions = an.compositions || {};
-an.compositions['12F0CBE7016F4FBAA1D11564ED923E04'] = {
+an.compositions['6EFA174C690A4AF88678C6F68BBD8B97'] = {
 	getStage: function() { return exportRoot.stage; },
 	getLibrary: function() { return lib; },
 	getSpriteSheet: function() { return ss; },
